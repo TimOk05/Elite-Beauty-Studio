@@ -2,6 +2,8 @@
 
 A responsive English-language demo for Elite Beauty Studio in Bedford. Plain HTML, CSS and JavaScript; no runtime dependencies or backend. Published files live only in `docs/`.
 
+[Open the published demo](https://timok05.github.io/Elite-Beauty-Studio/)
+
 ```powershell
 npm ci
 npx playwright install chromium
